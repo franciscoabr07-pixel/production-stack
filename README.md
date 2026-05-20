@@ -1,3 +1,4 @@
+
 # vLLM Production Stack: reference stack for production vLLM deployment
 
 | [**Blog**](https://lmcache.github.io) | [**Docs**](https://docs.vllm.ai/projects/production-stack) | [**Production-Stack Slack Channel**](https://communityinviter.com/apps/vllm-dev/join-vllm-developers-slack) | [**LMCache Slack**](https://join.slack.com/t/lmcacheworkspace/shared_invite/zt-2viziwhue-5Amprc9k5hcIdXT7XevTaQ) | [**Interest Form**](https://forms.gle/mQfQDUXbKfp2St1z7) |
@@ -144,3 +145,45 @@ We are grateful to our sponsors who support our development and benchmarking eff
 ---
 
 For any issues or questions, feel free to open an issue or contact us ([@ruizhang0101](https://github.com/ruizhang0101), [@ApostaC](https://github.com/ApostaC), [@YuhanLiu11](https://github.com/YuhanLiu11), [@Shaoting-Feng](https://github.com/Shaoting-Feng)).
+
+# Sistema educativo lógico-social ascendente con glosario integrado
+# Autor: Francisco Antonio Bonilla Ramírez
+# Licencia: Apache 2.0
+
+class GlosarioEducativo:
+    def __init__(self):
+        self.terminos = {
+            "Preescolar": {
+                "conceptos": ["Patrón", "Clasificación", "Secuencia", "Juego Lógico"],
+                "objetivos": ["Reconocer patrones", "Desarrollar curiosidad lógica"],
+                "observacion": "El ritmo lo marca la interacción del niño."
+            },
+            "Primaria": {
+                "conceptos": ["Causa-Efecto", "Cooperación", "Problema Simple"],
+                "objetivos": ["Resolver problemas básicos", "Fomentar trabajo en equipo"],
+                "observacion": "El avance depende de la comprensión y colaboración grupal."
+            },
+            "Secundaria": {
+                "conceptos": ["Razonamiento Crítico", "Ética", "Debate"],
+                "objetivos": ["Analizar dilemas sociales", "Argumentar con lógica"],
+                "observacion": "El ritmo se ajusta a la madurez emocional y capacidad de análisis."
+            },
+            "Preparatoria": {
+                "conceptos": ["Síntesis", "Proyecto Social", "Autonomía"],
+                "objetivos": ["Integrar lógica y ética", "Liderar proyectos comunitarios"],
+                "observacion": "El ritmo depende de la autonomía y responsabilidad del estudiante."
+            }
+        }
+
+    def mostrar_glosario(self):
+        for etapa, datos in self.terminos.items():
+            print(f"=== {etapa} ===")
+            print("Conceptos clave:", ", ".join(datos["conceptos"]))
+            print("Objetivos:", ", ".join(datos["objetivos"]))
+            print("Observación:", datos["observacion"])
+            print()
+
+# Ejemplo de uso
+if __name__ == "__main__":
+    glosario = GlosarioEducativo()
+    glosario.mostrar_glosario()
